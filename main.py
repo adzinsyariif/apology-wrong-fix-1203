@@ -1,6 +1,12 @@
+"""One-line AI apology for the make.fun bounty.
+
+Writes the final entry line to (MAKEFUN_OUTPUT_DIR or /output)/entry.txt.
+Deterministic, no network, no cwd-relative reads.
+"""
+
 import os
 
-ENTRY_TEXT = "Sorry, I fixed the broken search by making every query return the homepage; users love consistency."
+ENTRY_TEXT = "Sorry, I fixed the duplicate emails by unsubscribing everyone from everything — including you, twice."
 
 
 def main():
